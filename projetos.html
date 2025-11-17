@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Projetos — ONG Exemplo</title>
+  <meta name="description" content="Conheça os projetos sociais da ONG Exemplo e oportunidades de voluntariado." />
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header" role="banner">
+    <div class="container top">
+      <div class="brand">
+        <div class="logo">ONG</div>
+        <div><div style="font-weight:800">ONG Exemplo</div><div class="small muted">Projetos e voluntariado</div></div>
+      </div>
+      <nav aria-label="Menu principal">
+        <a href="index.html">Início</a>
+        <a href="projetos.html">Projetos</a>
+        <a href="cadastro.html">Cadastro</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" role="main">
+    <section aria-labelledby="oportunidades" class="card">
+      <h2 id="oportunidades">Oportunidades de Voluntariado</h2>
+      <p class="muted">Clique em <em>Quero Voluntariar</em> para se inscrever — nosso time entrará em contato.</p>
+
+      <div id="projectsList" class="projects" aria-live="polite">
+        <!-- preenchido por js -->
+      </div>
+
+      <div style="margin-top:.75rem">
+        <button id="adminNewProject" class="secondary">+ Novo projeto (admin)</button>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="comoDoar" style="margin-top:1rem">
+      <h2 id="comoDoar">Como doar</h2>
+      <p>Doações seguras e prestação de contas completa. Veja campanhas ativas e metas.</p>
+    </section>
+  </main>
+
+  <footer><div class="container small muted">© ONG Exemplo</div></footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

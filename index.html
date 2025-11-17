@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ONG Exemplo — Início</title>
+  <meta name="description" content="ONG Exemplo — missão, visão, projetos e como ajudar" />
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header" role="banner">
+    <div class="container top">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">ONG</div>
+        <div>
+          <div style="font-weight:800">ONG Exemplo</div>
+          <div class="small muted">Transparência • Impacto • Comunidade</div>
+        </div>
+      </div>
+      <nav aria-label="Menu principal">
+        <a href="index.html">Início</a>
+        <a href="projetos.html">Projetos</a>
+        <a href="cadastro.html">Cadastro</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" role="main">
+    <section class="card" aria-labelledby="missao">
+      <h2 id="missao">Missão, Visão e Valores</h2>
+      <p><strong>Missão:</strong> Promover ações sociais de impacto com transparência.</p>
+      <p><strong>Visão:</strong> Ser referência em engajamento comunitário.</p>
+      <p><strong>Valores:</strong> Ética, Transparência, Respeito.</p>
+    </section>
+
+    <div class="layout">
+      <section class="card" aria-labelledby="historia">
+        <h2 id="historia">História e Conquistas</h2>
+        <p>Desde 2010, atuamos em projetos nas áreas de educação, saúde e meio ambiente.</p>
+        <img src="index 1.jpg" alt="Equipe em ação">
+      </section>
+
+      <aside class="card" aria-labelledby="contato">
+        <h3 id="contato">Contato</h3>
+        <address>
+          Rua Exemplo, 123 — Cidade<br>
+          <a href="mailto:contato@ongexemplo.org">contato@ongexemplo.org</a><br>
+          <a href="tel:+5511999999999">+55 (11) 99999-9999</a>
+        </address>
+        <div style="margin-top:.75rem">
+          <a class="small" href="projetos.html">Veja projetos disponíveis →</a>
+        </div>
+      </aside>
+    </div>
+
+    <section class="card" aria-labelledby="galeria" style="margin-top:1rem">
+      <h2 id="galeria">Galeria de atividades</h2>
+      <div class="projects" id="homeGallery">
+        <div class="project card"><img src="index 2.jpg" alt="multirao comunitario"> <div class="p-body"><p class="muted">Mutirão comunitário</p></div></div>
+        <div class="project card"><img src="index 3.jpg" alt="capacitação"> <div class="p-body"><p class="muted">Capacitação</p></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container small muted">© <span id="year"></span> ONG Exemplo — Todos os direitos reservados</div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script src="js/app.js"></script>
+</body>
+</html>

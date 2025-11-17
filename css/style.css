@@ -1,0 +1,75 @@
+/* style.css - mobile-first, responsivo e acessível */
+:root{
+  --bg:#fbfcff; --primary:#0b74de; --accent:#ff7a59; --muted:#5b6470;
+  --card:#ffffff; --radius:10px; --container:1100px;
+  --gap:1rem; --shadow: 0 6px 18px rgba(11,20,40,.06);
+  --focus: 3px solid rgba(11,116,222,.15);
+  --text:#0b1220;
+  --success:#16a34a;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0; font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+  background:var(--bg); color:var(--text); -webkit-font-smoothing:antialiased;
+  line-height:1.45;
+}
+
+.container{max-width:var(--container); margin:0 auto; padding:1rem}
+
+/* Header */
+.header{
+  background:linear-gradient(90deg,var(--primary),#0a66c2);
+  color:#fff; padding:.85rem 0; border-radius:0 0 12px 12px;
+}
+.header .top{display:flex;align-items:center;justify-content:space-between;gap:.75rem}
+.brand{display:flex;align-items:center;gap:.75rem}
+.logo{width:44px;height:44px;border-radius:8px;background:linear-gradient(135deg,var(--accent),var(--primary));display:flex;align-items:center;justify-content:center;font-weight:800;color:#fff}
+.header nav a{color:rgba(255,255,255,.95);margin-left:1rem;text-decoration:none;font-weight:600}
+
+/* Main layout */
+main{padding:1rem 0}
+.grid{display:grid;gap:1rem}
+.card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:1rem}
+
+/* Projects grid */
+.projects{display:grid;grid-template-columns:1fr;gap:0.75rem}
+.project{display:flex;flex-direction:column;border-radius:8px;overflow:hidden}
+.project img{width:100%;height:160px;object-fit:cover;display:block}
+.p-body{padding:.65rem}
+
+/* Forms */
+label{display:block;font-weight:600;margin-top:.6rem}
+input,select,textarea,button{font-family:inherit}
+input,select,textarea{width:100%;padding:.6rem;border:1px solid #e6e9ef;border-radius:8px;font-size:.95rem}
+button{background:var(--primary);color:#fff;border:none;padding:.6rem .9rem;border-radius:8px;font-weight:700;cursor:pointer}
+button.secondary{background:transparent;color:var(--primary);border:1px solid rgba(11,116,222,.12)}
+
+/* Footer */
+footer{padding:1rem 0;color:var(--muted);text-align:center;font-size:.9rem;margin-top:1rem}
+
+/* Utility */
+.flex{display:flex;gap:.5rem;align-items:center}
+.muted{color:var(--muted)}
+.small{font-size:.9rem}
+
+/* Focus */
+:focus{outline:var(--focus);outline-offset:3px}
+
+/* Responsive */
+@media(min-width:700px){
+  .projects{grid-template-columns:repeat(2,1fr)}
+}
+@media(min-width:1000px){
+  .layout{display:grid;grid-template-columns:2fr 360px;gap:1.25rem}
+  .projects{grid-template-columns:repeat(2,1fr)}
+}
+
+/* Simple progress bar for campaigns */
+.progress{background:#eee;border-radius:999px;overflow:hidden;height:12px}
+.progress > i{display:block;height:100%;background:linear-gradient(90deg,var(--primary),var(--accent));}
+
+/* small tables / lists */
+.list-compact{list-style:none;padding:0;margin:0}
+.list-compact li{padding:.4rem 0;border-bottom:1px solid #f1f3f6}
